@@ -37,6 +37,7 @@ Foco atual em **LangGraph**, **MCP** e **RAG agêntico**.
 
 | Projeto | O que demonstra |
 |---|---|
+| [**Lobisomem multi-agente**](https://renanmiq-langgraph-lobisomem.hf.space) | Jogo de Lobisomem contra agentes LLM com papéis ocultos e memória privada — LangGraph, Gemini + Groq, demo no ar |
 | [**agents-AI**](https://github.com/RenanMiqueloti/agents-AI) | Painel multi-agente em LangGraph — HITL via `interrupt()`, servidor MCP próprio, multi-provider, evals com LLM-as-judge |
 | [**rag-chatbot**](https://github.com/RenanMiqueloti/rag-chatbot) | Pipeline RAG — Qdrant, hybrid BM25 + semantic, RRF, re-ranking com cross-encoder, FastAPI streaming, LangSmith |
 | [**mcp-tools-server**](https://github.com/RenanMiqueloti/mcp-tools-server) | Servidor MCP próprio — ferramentas utilitárias conectáveis ao Claude Desktop e qualquer cliente MCP |
@@ -46,15 +47,15 @@ Foco atual em **LangGraph**, **MCP** e **RAG agêntico**.
 
 ## Trajetória
 
-- **AI Ops Engineer @ miqueloti.tech** *(2025–atual)* — deploy e orquestração de agents em produção
-- **AI Engineer @ Tamy AI** *(2025–2026)* — agentes multi-tool com handoff humano e RAG sobre bases internas
-- **Data Scientist @ WEG** *(2023–2025)* — modelos preditivos para automação industrial
-- **TI & análise de sistemas @ BirminD** *(2021–2023)* · estágio web @ Melhor Escola *(2019–2021)*
+- **AI Engineer @ Cruzeiro do Sul** *(2026–atual)* — deploy e orquestração de agents
+- **AI Engineer @ Tamy AI** *(2025–2026)* — agents HITL e RAG sobre bases internas
+- **Data Scientist @ WEG** *(2023–2025)* — ML aplicado à automação e otimização de processos industriais
+- **Analista de sistemas @ BirminD (Grupo WEG)** *(2022–2023)* · estágio web @ Melhor Escola *(2019–2020)*
 - **Formação:** Computer & Information Sciences *(2019–2023)*
 
 ---
 
-## Aberto a oportunidades PJ remotas · mid/senior
+## Aberto a conversas sobre AI Engineering
 
 📬 [renanmiqueloti@gmail.com](mailto:renanmiqueloti@gmail.com) · 🌐 [renanmiqueloti.vercel.app](https://renanmiqueloti.vercel.app)
 
